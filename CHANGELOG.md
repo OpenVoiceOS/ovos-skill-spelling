@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.13.2a3](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.13.2a3) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.13.2a2...0.13.2a3)
+
+**Merged pull requests:**
+
+- translate\(da-DK\): vouch for no\_word [\#105](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/105) ([andlo](https://github.com/andlo))
+- fix: accept ovos-plugin-manager 3 [\#104](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/104) ([andlo](https://github.com/andlo))
+
 ## [0.13.2a2](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.13.2a2) (2026-10-29)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.13.2a1...0.13.2a2)
@@ -378,7 +387,6 @@
 **Merged pull requests:**
 
 - fix:long description [\#5](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/5) ([JarbasAl](https://github.com/JarbasAl))
-- modernize imports [\#4](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/4) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [V0.1.0](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/V0.1.0) (2024-09-02)
 
@@ -387,11 +395,6 @@
 ## [V0.0.0](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/V0.0.0) (2024-09-02)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/V0.0.0a2...V0.0.0)
-
-**Merged pull requests:**
-
-- pt-pt/translate [\#3](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/3) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-- pt-pt/translate [\#2](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/2) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [V0.0.0a2](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/V0.0.0a2) (2023-12-30)
 
