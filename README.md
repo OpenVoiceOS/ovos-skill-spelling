@@ -1,33 +1,55 @@
-# <img src='https://raw.githack.com/FortAwesome/Font-Awesome/master/svgs/solid/book-reader.svg' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Spelling
+# Spelling
+<!-- agent-hint
+covers: what the spelling skill does, how to install it, what to say, settings
+source: __init__.py, pyproject.toml, locale/
+generated: no
+verify: python3 docs/check_examples.py
+see: docs/index.md
+-->
 
-An [OVOS](https://github.com/OpenVoiceOS) skill that spells words out loud.
-
-## About
-
-This skill spells any word that speech-to-text can understand. It speaks the letters and, on devices with a screen such as the Mark 1, shows them too.
-
-## Examples
-
-* "How do you spell aardvark?"
-* "Spell succotash"
-* "How do you spell bureaucracy?"
-* "Spell omnipotence"
+This [OpenVoiceOS](https://github.com/OpenVoiceOS) skill spells a word aloud.
+It also sends the word to the face plate of a device such as the Mark 1.
 
 ## Install
 
-Install this skill through the OVOS skill store, or add it to an [OVOS](https://github.com/OpenVoiceOS/ovos-core) installation with pip:
-
 ```bash
-pip install ovos-skill-spelling
+uv pip install --prerelease=allow ovos-skill-spelling
 ```
+
+The stable release on PyPI does not have the behaviour that these pages describe, so the command permits a prerelease.
+
+Run the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.
+The skill needs no API key, and its code calls no network service.
+The skill ID is `skill-ovos-spelling.openvoiceos`.
+
+## What to say
+
+| You say | Result | It answers |
+| --- | --- | --- |
+| "spell banana" | The skill spells the word. | `B; A; N; A; N; A` |
+| "how do you spell cat" | The skill spells the word. | `C; A; T` |
+| "how do you spell it" | The skill asks for the word. | "What word would you like me to spell?" or "Which word should I spell?" |
+
+You can also say "what is the spelling of bureaucracy" or "give me the spelling of onomatopoeia".
+
+In other languages, put your word in place of `{word}`: `soletra {word}` (pt-PT), `épelle {word}` (fr-FR), `buchstabiere {word}` (de-DE).
+
+## Settings
+
+The skill has no settings.
+
+## Documentation
+
+| Page | What you get there |
+| --- | --- |
+| [Voice commands](docs/voice-commands.md) | The sentences, the follow-up question and the phrases that the skill leaves alone. |
+| [Languages](docs/languages.md) | One request for each language. |
+| [OVOS technical manual: skill examples](https://openvoiceos.github.io/beta-technical-manual/skill-examples-fun/) | The spelling skill next to other OVOS skills. |
 
 ## Credits
 
 Mycroft AI (@MycroftAI)
 
-## Category
-**Information**
+## License
 
-## Tags
-#spell
-#spelling
+[Apache-2.0](LICENSE)
