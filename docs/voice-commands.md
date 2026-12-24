@@ -35,7 +35,7 @@ The intent engine of your device decides which utterance matches.
 
 The skill puts `; ` between the characters of the word and makes them uppercase.
 A space in a phrase is also a character.
-The skill speaks the result and waits for the speech to end.
+The skill speaks the result and waits for the speech to end, for 15 seconds at most.
 
 The skill also sends these messages, for a face plate such as the one of the Mark 1:
 
@@ -43,8 +43,8 @@ The skill also sends these messages, for a face plate such as the one of the Mar
 | --- | --- | --- |
 | `enclosure.mouth.events.deactivate` | before the speech | stops the mouth movement |
 | `enclosure.mouth.text` | before the speech | shows the word |
-| `enclosure.mouth.events.activate` | after the speech | starts the mouth movement again |
-| `enclosure.mouth.reset` | after the speech | clears the display |
+| `enclosure.mouth.events.activate` | after the wait | starts the mouth movement again |
+| `enclosure.mouth.reset` | after the wait | clears the display |
 
 ## When the skill asks for the word
 
