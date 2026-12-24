@@ -16,7 +16,7 @@ It also sends the word to the face plate of a device such as the Mark 1.
 uv pip install --prerelease=allow ovos-skill-spelling
 ```
 
-The stable release on PyPI does not have the behaviour that these pages describe, so the command permits a prerelease.
+The stable release on PyPI does not ask for a missing word and does not use the `spell.intent` sentences, so the command permits a prerelease.
 
 Run the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.
 The skill needs no API key, and its code calls no network service.
