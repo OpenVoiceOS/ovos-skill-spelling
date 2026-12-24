@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.13.2a4](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.13.2a4) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.13.2a3...0.13.2a4)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#109](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/109) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- ci: publish the alpha when a fork pull request is merged [\#107](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/107) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.13.2a3](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.13.2a3) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.13.2a2...0.13.2a3)
@@ -303,20 +312,20 @@
 
 ## [0.2.6a3](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.2.6a3) (2024-12-02)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.6a2...0.2.6a3)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.6a1...0.2.6a3)
 
 **Merged pull requests:**
 
 - Release 0.2.6a3 [\#18](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/18) ([github-actions[bot]](https://github.com/apps/github-actions))
 - import galician translations [\#17](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/17) ([JarbasAl](https://github.com/JarbasAl))
 
-## [0.2.6a2](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.2.6a2) (2024-11-25)
-
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.6a1...0.2.6a2)
-
 ## [0.2.6a1](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.2.6a1) (2024-11-25)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.5...0.2.6a1)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.6a2...0.2.6a1)
+
+## [0.2.6a2](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.2.6a2) (2024-11-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.5...0.2.6a2)
 
 **Merged pull requests:**
 
@@ -368,25 +377,13 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.2...0.2.3a1)
 
-**Merged pull requests:**
-
-- fix:allow workshop 3.0.0 [\#7](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/7) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [0.2.2](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.2.2) (2024-10-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/0.2.2a1...0.2.2)
 
-**Merged pull requests:**
-
-- Release 0.2.2a1 [\#6](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/6) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.2.2a1](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/0.2.2a1) (2024-10-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-spelling/compare/V0.1.0...0.2.2a1)
-
-**Merged pull requests:**
-
-- fix:long description [\#5](https://github.com/OpenVoiceOS/ovos-skill-spelling/pull/5) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [V0.1.0](https://github.com/OpenVoiceOS/ovos-skill-spelling/tree/V0.1.0) (2024-09-02)
 
