@@ -66,7 +66,7 @@ flowchart TD
 An answer is not usable in these cases:
 
 - You give no answer.
-- You say "cancel". This answer does not stop the question.
+- You say "cancel". This answer does not stop the question ([issue #108](https://github.com/OpenVoiceOS/ovos-skill-spelling/issues/108)).
 - The answer is a word from `word.blacklist`, such as "it".
 
 After the second unusable answer, the skill says "Sorry, I did not catch which word to spell." or "I still do not know which word you mean."

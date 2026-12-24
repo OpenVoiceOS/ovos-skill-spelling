@@ -37,4 +37,4 @@ The workflow files are in `.github/workflows/`.
 - A locale with an `.intent` file has `test/end2end/cross_skill_<lang>.jsonl`. It holds 30 rows or more from 8 skills or more, each with a `source_sha` of 40 characters (`test_cross_skill_negatives.py`).
 - The routing checks in `test/end2end/` are a rate gate. The run fails when the routing rate is below `ovoscope_min_routing_rate` in `pyproject.toml`.
 - The `en-US` locale must exist (`skill-check.yml`).
-- A merge to `dev` publishes an alpha release (`release_workflow.yml`).
+- A merge to `dev` publishes an alpha release (`release_workflow.yml`). A merge that changes only documentation publishes nothing.
